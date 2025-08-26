@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Light Theme (default) */
+:root {
+    --color-bg: #ffffff;
+    --color-bg-secondary: #f9f9f9;
+    --color-text: #333333;
+    --color-border: #dddddd;
+    --color-primary: #007BFF;
+    --color-primary-hover: #0056b3;
+
+    /* Table */
+    --table-header-bg: #343741;
+    --table-header-text: #ffffff;
+    --table-row-alt: #f9f9f9;
+    --table-row-hover: #f1f1f1;
+
+    /* Shadows */
+    --shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+    /* Existing vars ... */
+    --navbar-bg: #343741;
+    --navbar-text: #ffffff;
+    --navbar-link: #fbced4;
+    --navbar-link-hover: #ffffff;
+    --logo-highlight: #fbced4;
+
+    /* card */
+      --card-bg: #ffffff;
+  --card-text: #111827;
+  --card-subtext: #4b5563;
+  --card-border: #e5e7eb;
+  --card-shadow: rgba(0, 0, 0, 0.1);
+
+  --price-color: #2563eb;
+  --rating-color: #f59e0b;
+  --btn-bg: #2563eb;
+  --btn-bg-hover: #1d4ed8;
+  --btn-text: #ffffff;
+}
+
+/* Dark Theme */
+.dark {
+    --color-bg: #121212;
+    --color-bg-secondary: #1e1e1e;
+    --color-text: #e0e0e0;
+    --color-border: #333333;
+    --color-primary: #3399ff;
+    --color-primary-hover: #1a73e8;
+
+    /* Table */
+    --table-header-bg: #22252d;
+    --table-header-text: #ffffff;
+    --table-row-alt: #1a1a1a;
+    --table-row-hover: #2a2a2a;
+
+    --shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+
+    /* Existing vars ... */
+    --navbar-bg: #1e1e1e;
+    --navbar-text: #e0e0e0;
+    --navbar-link: #90caf9;
+    /* softer blue link */
+    --navbar-link-hover: #ffffff;
+    --logo-highlight: #ff8a80;
+
+    /* card */
+      --card-bg: #1f2937;
+  --card-text: #f3f4f6;
+  --card-subtext: #9ca3af;
+  --card-border: #374151;
+  --card-shadow: rgba(0, 0, 0, 0.4);
+
+  --price-color: #60a5fa;
+  --rating-color: #fbbf24;
+  --btn-bg: #3b82f6;
+  --btn-bg-hover: #2563eb;
+  --btn-text: #ffffff;
+}
+
+/* Global Reset */
+body,
+#app-vue {
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: Arial, sans-serif;
+    transition: background 0.3s ease, color 0.3s ease;
+    min-height: 100vh;
+}
+
+button {
+    background: var(--logo-highlight);
+    padding: 5px 12px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
